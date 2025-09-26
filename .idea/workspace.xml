@@ -67,7 +67,23 @@
       <option name="project" value="LOCAL" />
       <updated>1758854266269</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="-variable tax defined&#10;-removed topping multiplication(2) (Ticket1)&#10;-">
+      <option name="closed" value="true" />
+      <created>1758856798642</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1758856798642</updated>
+    </task>
+    <task id="LOCAL-00003" summary="-variable tax defined&#10;-removed topping multiplication(2) (Ticket1)&#10;-">
+      <option name="closed" value="true" />
+      <created>1758856917818</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1758856917818</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
